@@ -1,0 +1,15 @@
+metric,value
+train_rows,103904
+test_rows,25976
+combined_rows,129880
+missing_satisfaction,0
+missing_arrival_delay,393
+missing_service_ratings,0
+rows_removed,393
+cleaned_rows,129487
+duplicate_source_ids,0
+archived_cleaned_exact_match,1
+max_departure_delay_minutes,1592
+max_arrival_delay_minutes,1584
+max_total_delay_minutes,3176
+wifi_zero_count,3908

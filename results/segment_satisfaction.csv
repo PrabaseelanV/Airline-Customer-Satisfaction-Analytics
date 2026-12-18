@@ -1,0 +1,53 @@
+cabin,dimension,segment,n,satisfied,rate_pct
+Overall,Age_Group,<25,24588,6825,27.757442655
+Overall,Age_Group,25–39,39274,15303,38.964709477
+Overall,Age_Group,40–59,53457,30846,57.7024524384
+Overall,Age_Group,60+,12168,3288,27.0216962525
+Overall,Gender,Female,65703,28179,42.8884525821
+Overall,Gender,Male,63784,28083,44.028282955
+Overall,Customer Type,Loyal Customer,105773,50574,47.8137142749
+Overall,Customer Type,disloyal Customer,23714,5688,23.9858311546
+Overall,Type of Travel,Business travel,89445,52207,58.3677120018
+Overall,Type of Travel,Personal Travel,40042,4055,10.1268667899
+Overall,Distance_Group,<1000,74880,24759,33.0649038462
+Overall,Distance_Group,1000–2499,37307,18785,50.3524807677
+Overall,Distance_Group,2500+,17300,12718,73.5144508671
+Business,Age_Group,<25,6066,3701,61.0121991428
+Business,Age_Group,25–39,19823,11593,58.4825707511
+Business,Age_Group,40–59,32194,25670,79.7353544139
+Business,Age_Group,60+,3907,2086,53.391348861
+Business,Gender,Female,31179,21540,69.0849610315
+Business,Gender,Male,30811,21510,69.8127292201
+Business,Customer Type,Loyal Customer,52780,39395,74.6400151573
+Business,Customer Type,disloyal Customer,9210,3655,39.6851248643
+Business,Type of Travel,Business travel,59325,42737,72.0387694901
+Business,Type of Travel,Personal Travel,2665,313,11.7448405253
+Business,Distance_Group,<1000,23430,14291,60.9944515578
+Business,Distance_Group,1000–2499,22208,16205,72.9692002882
+Business,Distance_Group,2500+,16352,12554,76.7734833659
+Eco Plus,Age_Group,<25,1986,352,17.7240684794
+Eco Plus,Age_Group,25–39,3110,863,27.7491961415
+Eco Plus,Age_Group,40–59,3031,876,28.9013526889
+Eco Plus,Age_Group,60+,1253,219,17.4780526736
+Eco Plus,Gender,Female,4953,1167,23.5614778922
+Eco Plus,Gender,Male,4427,1143,25.8188389429
+Eco Plus,Customer Type,Loyal Customer,8468,2237,26.4170996693
+Eco Plus,Customer Type,disloyal Customer,912,73,8.00438596491
+Eco Plus,Type of Travel,Business travel,4889,1919,39.2513806504
+Eco Plus,Type of Travel,Personal Travel,4491,391,8.70630149187
+Eco Plus,Distance_Group,<1000,7180,1849,25.7520891365
+Eco Plus,Distance_Group,1000–2499,2037,421,20.6676485027
+Eco Plus,Distance_Group,2500+,163,40,24.5398773006
+Eco,Age_Group,<25,16536,2772,16.763425254
+Eco,Age_Group,25–39,16341,2847,17.4224343675
+Eco,Age_Group,40–59,18232,4300,23.5849056604
+Eco,Age_Group,60+,7008,983,14.026826484
+Eco,Gender,Female,29571,5472,18.5046160089
+Eco,Gender,Male,28546,5430,19.0219295173
+Eco,Customer Type,Loyal Customer,44525,8942,20.0830993824
+Eco,Customer Type,disloyal Customer,13592,1960,14.4202472042
+Eco,Type of Travel,Business travel,25231,7551,29.9274701756
+Eco,Type of Travel,Personal Travel,32886,3351,10.1897463966
+Eco,Distance_Group,<1000,44270,8619,19.4691664784
+Eco,Distance_Group,1000–2499,13062,2159,16.5288623488
+Eco,Distance_Group,2500+,785,124,15.7961783439

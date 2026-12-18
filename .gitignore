@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+reproduced/
+train.csv
+test.csv
+airline_satisfaction_cleaned.xls
+.ipynb_checkpoints/

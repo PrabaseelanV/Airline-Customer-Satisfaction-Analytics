@@ -1,0 +1,77 @@
+cabin,variable,pearson_r,n
+Overall,Inflight wifi service,0.283291139409,129487
+Overall,Departure/Arrival time convenient,-0.0544565120773,129487
+Overall,Ease of Online booking,0.168704482588,129487
+Overall,Gate location,-0.00292278252205,129487
+Overall,Food and drink,0.21116399686,129487
+Overall,Online boarding,0.501620303849,129487
+Overall,Seat comfort,0.34857594809,129487
+Overall,Inflight entertainment,0.398333913632,129487
+Overall,On-board service,0.322329157141,129487
+Overall,Leg room service,0.312557024898,129487
+Overall,Baggage handling,0.248651429354,129487
+Overall,Checkin service,0.237145910399,129487
+Overall,Inflight service,0.245027372913,129487
+Overall,Cleanliness,0.306890624686,129487
+Overall,Total_Delay,-0.0551592689169,129487
+Overall,Delay_Flag,-0.0693542643721,129487
+Overall,Departure Delay in Minutes,-0.0510315313141,129487
+Overall,Arrival Delay in Minutes,-0.0582750926829,129487
+Overall,Flight Distance,0.298205650943,129487
+Business,Inflight wifi service,0.173942306207,61990
+Business,Departure/Arrival time convenient,0.0137945902405,61990
+Business,Ease of Online booking,0.0655828470612,61990
+Business,Gate location,-0.00398479922698,61990
+Business,Food and drink,0.226235319536,61990
+Business,Online boarding,0.511637638501,61990
+Business,Seat comfort,0.424371203153,61990
+Business,Inflight entertainment,0.505853338547,61990
+Business,On-board service,0.436962404292,61990
+Business,Leg room service,0.428703930454,61990
+Business,Baggage handling,0.380653456102,61990
+Business,Checkin service,0.337478216146,61990
+Business,Inflight service,0.38148234504,61990
+Business,Cleanliness,0.402593626047,61990
+Business,Total_Delay,-0.058808371143,61990
+Business,Delay_Flag,-0.0634764901051,61990
+Business,Departure Delay in Minutes,-0.0545288204546,61990
+Business,Arrival Delay in Minutes,-0.0620309853185,61990
+Business,Flight Distance,0.148013313598,61990
+Eco Plus,Inflight wifi service,0.488081031558,9380
+Eco Plus,Departure/Arrival time convenient,-0.0748684227198,9380
+Eco Plus,Ease of Online booking,0.123048922146,9380
+Eco Plus,Gate location,0.00700195850781,9380
+Eco Plus,Food and drink,0.259110520654,9380
+Eco Plus,Online boarding,0.336757374789,9380
+Eco Plus,Seat comfort,0.231885558224,9380
+Eco Plus,Inflight entertainment,0.32746131742,9380
+Eco Plus,On-board service,0.072992089274,9380
+Eco Plus,Leg room service,0.0701371999983,9380
+Eco Plus,Baggage handling,-0.0278188244478,9380
+Eco Plus,Checkin service,0.0359149815394,9380
+Eco Plus,Inflight service,-0.0325739029567,9380
+Eco Plus,Cleanliness,0.259405904654,9380
+Eco Plus,Total_Delay,-0.0758067160977,9380
+Eco Plus,Delay_Flag,-0.118273377154,9380
+Eco Plus,Departure Delay in Minutes,-0.0740256109884,9380
+Eco Plus,Arrival Delay in Minutes,-0.0760268729848,9380
+Eco Plus,Flight Distance,-0.0548192750684,9380
+Eco,Inflight wifi service,0.470484932009,58117
+Eco,Departure/Arrival time convenient,-0.0245994725286,58117
+Eco,Ease of Online booking,0.229918336807,58117
+Eco,Gate location,-0.0137406922485,58117
+Eco,Food and drink,0.143765613111,58117
+Eco,Online boarding,0.314362114664,58117
+Eco,Seat comfort,0.124243053216,58117
+Eco,Inflight entertainment,0.184059474378,58117
+Eco,On-board service,0.0736962593035,58117
+Eco,Leg room service,0.0649933429634,58117
+Eco,Baggage handling,0.00978171829868,58117
+Eco,Checkin service,0.0365864050672,58117
+Eco,Inflight service,0.00813274426102,58117
+Eco,Cleanliness,0.136117976919,58117
+Eco,Total_Delay,-0.0509167515984,58117
+Eco,Delay_Flag,-0.091388581193,58117
+Eco,Departure Delay in Minutes,-0.0482860572604,58117
+Eco,Arrival Delay in Minutes,-0.0526378532464,58117
+Eco,Flight Distance,-0.0486696104619,58117
